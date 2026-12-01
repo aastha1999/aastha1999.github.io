@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a17">
+  <meta name="description" content="Aastha Asthana builds backend systems and shares what she learns through conference talks, technical writing, and runnable demos.">
+  <title>Aastha Asthana · Software Engineer</title>
+  <link rel="icon" type="image/png" href="./icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="wordmark" href="#">aastha<span>.</span></a>
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#speaking">Speaking</a>
+          <a href="#writing">Writing</a>
+        </div>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap hero-layout">
+        <div>
+          <p class="eyebrow hero-label">Software engineer · Bengaluru, India</p>
+          <h1 id="intro">Aastha<br>Asthana<span>.</span></h1>
+          <p class="intro">I build backend systems and share what I learn through talks, technical writing, and runnable demos.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">Explore my work</a>
+            <a class="button dark-outline" href="https://github.com/aastha1999">GitHub</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-wide"></div>
+          <div class="orbit orbit-tall"></div>
+          <div class="orbit orbit-cross"></div>
+          <span class="node node-top"></span>
+          <span class="node node-left"></span>
+          <span class="node node-bottom"></span>
+          <span class="node node-right"></span>
+          <span class="hero-glyph">{<i>·</i>}</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section wrap">
+      <h2>Selected work</h2>
+      <div class="work-grid">
+        <article class="card">
+          <p class="eyebrow">Salesforce · Nov 2024 onward</p>
+          <h3>Enterprise integrations &amp; compliance</h3>
+          <p>Built integrations for Snowflake, Qlik, and Adobe Sign, among others. Shipped four compliance controls with atomic deployment and rollback, and added change tracking across 14 CMDB entity types so sync jobs could skip unchanged organizations.</p>
+        </article>
+        <article class="card">
+          <p class="eyebrow">Pocket FM · Mar 2022 – Nov 2024</p>
+          <h3>Backend performance at scale</h3>
+          <p>Cut show-detail API p99 latency from 461 ms to 266 ms and reduced Redis memory usage fivefold. Built a Kafka pipeline for ML recommendations and an Elasticsearch pipeline for hashtag autocomplete.</p>
+        </article>
+        <article class="project">
+          <div>
+            <p class="eyebrow">Open-source project · FastAPI &amp; ElevenLabs</p>
+            <h3>Voice IT Service Desk</h3>
+            <p>A runnable voice-agent demo with webhook tools, server-side confirmations, and a simulated device-management service covered by 62 automated tests.</p>
+          </div>
+          <a class="button light-outline" href="https://github.com/aastha1999/voice-it-service-desk">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="speaking" class="talk section">
+      <div class="wrap">
+        <h2>Speaking</h2>
+        <div class="talk-grid">
+          <div class="talk-art" aria-hidden="true">
+            <div class="stack">
+              <span class="stack-layer"></span>
+              <span class="stack-layer"></span>
+              <span class="stack-layer"></span>
+            </div>
+          </div>
+          <article class="talk-copy">
+            <p class="eyebrow">PyCon Italia · May 2026</p>
+            <h3>Beyond Caching</h3>
+            <p>How Python developers can use Redis data structures for shared queues, counters, and sliding-window rate limiting.</p>
+            <div class="actions">
+              <a class="button primary" href="https://www.youtube.com/watch?v=Lw-FcUCi_u0">Watch the talk</a>
+              <a class="button dark-outline" href="https://cdn.pycon.it/files/proposal_material/c9835562-b441-4a19-b1ab-e9a0b4693656.pdf">Slides</a>
+              <a class="button dark-outline" href="https://github.com/aastha1999/pycon-italia-2026-redis">Demo code</a>
+            </div>
+            <a class="event-link" href="https://2026.pycon.it/it/event/beyond-caching-supercharging-python-with-redis-data-structures">Conference listing</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing" class="section wrap">
+      <h2>Technical writing</h2>
+      <ul class="writing">
+        <li><a href="https://aastha2.hashnode.dev/sandboxing-101-how-ai-agents-execute-code-safely-part-1"><span>Sandboxing 101: How AI Agents Execute Code Safely</span><small>Hashnode</small></a></li>
+        <li><a href="https://www.blackslate.io/articles/redis-high-availability-and-sharding-techniques"><span>Redis high availability and sharding techniques</span><small>BlackSlate</small></a></li>
+        <li><a href="https://www.blackslate.io/tech-stack/reduce-redis-memory-utilization-with-redisinsight"><span>Reducing Redis memory usage with RedisInsight</span><small>BlackSlate</small></a></li>
+        <li><a href="https://www.blackslate.io/tech-stack/redis-as-a-high-performance-cache-for-python-application"><span>Redis as a high-performance cache for Python</span><small>BlackSlate</small></a></li>
+        <li><a href="https://www.blackslate.io/tech-stack/cassandra-use-cases-and-python-crud-operations"><span>Cassandra use cases and CRUD operations in Python</span><small>BlackSlate</small></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact" class="section footer">
+    <div class="wrap footer-layout">
+      <div>
+        <h2>Get in touch</h2>
+        <p>For engineering roles, conference talks, or developer education projects, reach me on LinkedIn.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="https://www.linkedin.com/in/aasthaasthana/">LinkedIn</a>
+        <a class="button dark-outline" href="https://github.com/aastha1999">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
